@@ -1,7 +1,7 @@
 ---
 title: Drugačija neka mladost u bivšoj Jugi
 date: 2026-12-11
-image: /images/blog/506435581-10097367020352615-4370572362292144182-n.jpg
+image: /images/blog/5bcac8bf-af97-449c-90cd-ad1d96060ad2.jpg
 kategorija: lifestyle
 published: true
 ---
